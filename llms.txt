@@ -1,0 +1,14 @@
+# Ma Paperasse Facile
+
+> Futur blog d'astuces et de guides pour simplifier les démarches administratives en Suisse romande (Vaud, Genève, Valais, Fribourg, Neuchâtel, Jura, Jura bernois). Site en construction : le contenu sera publié prochainement.
+
+## Thèmes prévus
+- Assurance maladie (LAMal)
+- Impôts
+- Permis et séjour
+- Déménagement et changement d'adresse
+- AVS et prévoyance
+- Vie quotidienne
+
+## Pages
+- [Accueil](https://mapaperassefacile.ch/): présentation du projet
