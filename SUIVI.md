@@ -11,7 +11,7 @@ Dernière mise à jour : 2026-12-14
 ## À faire – mise en ligne
 - [ ] Confirmer le nom de domaine (`mapaperassefacile.ch` utilisé comme placeholder partout)
 - [ ] Choisir l'hébergement et déployer
-- [ ] Ajouter favicon + image Open Graph (`og:image`)
+- [x] Favicon + og:image ajoutés
 - [ ] Déclarer le site dans Google Search Console + envoyer le sitemap
 - [ ] Déclarer le site dans Bing Webmaster Tools
 - [ ] Valider le JSON-LD (search.google.com/test/rich-results)
@@ -24,7 +24,7 @@ Dernière mise à jour : 2026-12-14
 - [ ] Ajouter mentions légales / politique de confidentialité
 
 ## À faire – technique
-- [ ] Compiler Tailwind + daisyUI en local (retirer les CDN) pour de meilleures performances
+- [x] Tailwind + daisyUI compilés en local (`npm i && npm run build` après toute modif de classes ; style.css est commité)
 - [ ] Choisir un générateur de site (Astro, Eleventy…) dès qu'il y a plusieurs pages
 - [ ] Mettre à jour sitemap.xml et llms.txt à chaque nouvelle page
 
